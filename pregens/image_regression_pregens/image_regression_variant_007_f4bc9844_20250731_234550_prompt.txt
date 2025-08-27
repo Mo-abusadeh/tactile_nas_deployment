@@ -1,0 +1,7 @@
+Generated image_regression Variant 7
+Timestamp: 2025-07-31T23:45:51.066341
+Prompt Hash: f4bc9844
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Remove the `nn.Dropout` layer from the regressor head, as it can sometimes harm regression performance."""

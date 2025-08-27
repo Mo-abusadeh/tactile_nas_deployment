@@ -1,0 +1,7 @@
+Generated image_regression Variant 11
+Timestamp: 2025-07-31T23:47:06.669781
+Prompt Hash: bd333b95
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Add a `nn.LayerNorm` layer to the regressor head for stable activation statistics."""

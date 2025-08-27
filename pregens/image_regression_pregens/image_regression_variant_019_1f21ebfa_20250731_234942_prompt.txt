@@ -1,0 +1,7 @@
+Generated image_regression Variant 19
+Timestamp: 2025-07-31T23:49:43.143393
+Prompt Hash: 1f21ebfa
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Refactor the regressor head into its own `nn.Module` class for better encapsulation."""

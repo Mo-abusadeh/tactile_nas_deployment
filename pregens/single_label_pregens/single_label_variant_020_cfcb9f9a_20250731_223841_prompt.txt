@@ -1,0 +1,7 @@
+Generated single_label Variant 20
+Timestamp: 2025-07-31T22:38:42.071448
+Prompt Hash: cfcb9f9a
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Make the classifier head more lightweight by reducing its hidden layer size and removing dropout."""

@@ -1,0 +1,7 @@
+Generated single_label Variant 7
+Timestamp: 2025-07-31T22:34:04.615917
+Prompt Hash: 72b74a71
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Adjust the dropout probability in the classifier head to 0.6 for stronger regularization."""

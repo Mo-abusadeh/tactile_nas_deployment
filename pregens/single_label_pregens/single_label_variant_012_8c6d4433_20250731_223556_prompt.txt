@@ -1,0 +1,7 @@
+Generated single_label Variant 12
+Timestamp: 2025-07-31T22:35:57.537316
+Prompt Hash: 8c6d4433
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Integrate a Squeeze-and-Excitation (SE) block after the `conv3` block to recalibrate channel features."""

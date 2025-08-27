@@ -1,0 +1,7 @@
+Generated single_label Variant 17
+Timestamp: 2025-07-31T22:37:44.206458
+Prompt Hash: eae12566
+Temperature: 0.6
+Model: gemini
+==================================================
+"""Change the final activation to a standard `nn.Softmax(dim=1)` for direct probability outputs."""
